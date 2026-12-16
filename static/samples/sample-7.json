@@ -1,0 +1,47 @@
+{
+  "id": "sample-7",
+  "title": "Hostel transfer request",
+  "fields": {
+    "name": "Tara Gupta",
+    "registration": "12403107",
+    "reference": "NU-2607",
+    "date": "22/11/2026",
+    "department": "Student Housing",
+    "email": "studentl08@example.org"
+  },
+  "kind": "Application",
+  "prediction": {
+    "kind": "Application",
+    "score": 59,
+    "keywords": [
+      "request",
+      "kindly",
+      "for",
+      "attached",
+      "have"
+    ]
+  },
+  "pages": [
+    {
+      "text": "Northbridge University\n\nOffice of Academic Records\n\nHostel transfer request\n\nReference: NU-2607\n\nDate: 22/11/2026\n\nDepartment: Student Housing\n\nStudent name: Tara Gupta\n\nRegistration no: 12403107\n\nEmail: studentl08@example.org\n\n| kindly request a change of residence to the north\nhostel. | have attached the relevant consent letter and\nsupporting information.\n\nOffice of the Registrar\n\nSample record for demonstration",
+      "confidence": 94,
+      "boxes": [
+        {
+          "word": "studentl08@example.org",
+          "x": 0.16912335143522111,
+          "y": 0.4728682170542636,
+          "w": 0.2986811481768813,
+          "h": 0.01908169350029815,
+          "confidence": 34
+        }
+      ],
+      "angle": 1.7,
+      "image": "/samples/sample-7.jpg"
+    }
+  ],
+  "version": 0,
+  "updated": "2026-11-21T10:00:00.000Z",
+  "state": "review",
+  "sample": true,
+  "filename": "scan-08.jpg"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "sample-0",
+  "title": "Semester examination schedule",
+  "fields": {
+    "name": "",
+    "registration": "",
+    "reference": "NU-2600",
+    "date": "01/11/2026",
+    "department": "Academic Affairs",
+    "email": ""
+  },
+  "kind": "Notice",
+  "prediction": {
+    "kind": "Notice",
+    "score": 94,
+    "keywords": [
+      "the",
+      "department",
+      "check",
+      "revised",
+      "timetable"
+    ]
+  },
+  "pages": [
+    {
+      "text": "Northbridge University\n\nOffice of Academic Records\n\nSemester examination schedule\nReference: NU-2600\n\nDate: 01/11/2026\n\nDepartment: Academic Affairs\n\nThe revised examination timetable is available on the\nstudent portal. Students must check their assigned room\nand report thirty minutes before the examination.\nOffice of the Registrar\n\nSample record for demonstration",
+      "confidence": 96,
+      "boxes": [],
+      "angle": 0,
+      "image": "/samples/sample-0.jpg"
+    }
+  ],
+  "version": 0,
+  "updated": "2026-11-28T10:00:00.000Z",
+  "state": "verified",
+  "sample": true,
+  "filename": "scan-01.jpg"
+}

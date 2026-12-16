@@ -1,0 +1,6 @@
+-r requirements.txt
+httpx==0.28.1
+scikit-learn==1.8.0
+opencv-python-headless==5.1.0.95
+numpy==2.3.5
+Pillow==13.0.0

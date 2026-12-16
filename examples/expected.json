@@ -1,0 +1,153 @@
+[
+  {
+    "kind": "Notice",
+    "title": "Semester examination schedule",
+    "fields": {
+      "reference": "NU-2600",
+      "date": "01/11/2026",
+      "department": "Academic Affairs"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nSemester examination schedule\nReference: NU-2600\nDate: 01/11/2026\nDepartment: Academic Affairs\nThe revised examination timetable is available on the\nstudent portal. Students must check their assigned room\nand report thirty minutes before the examination.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-01.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Application",
+    "title": "Merit scholarship application",
+    "fields": {
+      "reference": "NU-2601",
+      "date": "04/11/2026",
+      "department": "Financial Aid",
+      "name": "Dev Mehta",
+      "registration": "12403101",
+      "email": "student102@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nMerit scholarship application\nReference: NU-2601\nDate: 04/11/2026\nDepartment: Financial Aid\nStudent name: Dev Mehta\nRegistration no: 12403101\nEmail: student102@example.org\nI request consideration for the academic merit\nscholarship. My supporting marksheet and proof of\nenrolment are attached for review.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-02.jpg",
+    "angle": -4.1,
+    "quality": 2
+  },
+  {
+    "kind": "Certificate",
+    "title": "Internship completion certificate",
+    "fields": {
+      "reference": "NU-2602",
+      "date": "07/11/2026",
+      "department": "Career Services",
+      "name": "Ira Sen",
+      "registration": "12403102",
+      "email": "student103@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nInternship completion certificate\nReference: NU-2602\nDate: 07/11/2026\nDepartment: Career Services\nStudent name: Ira Sen\nRegistration no: 12403102\nEmail: student103@example.org\nThis is to certify that the student has successfully\ncompleted a summer internship in computer vision and\ndata analytics.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-03.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Form",
+    "title": "Library membership form",
+    "fields": {
+      "reference": "NU-2603",
+      "date": "10/11/2026",
+      "department": "Central Library",
+      "name": "Aman Rao",
+      "registration": "12403103",
+      "email": "student104@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nLibrary membership form\nReference: NU-2603\nDate: 10/11/2026\nDepartment: Central Library\nStudent name: Aman Rao\nRegistration no: 12403103\nEmail: student104@example.org\nComplete all fields and sign the membership\ndeclaration. The applicant agrees to return borrowed\nbooks before the due date.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-04.jpg",
+    "angle": 3.2,
+    "quality": 1
+  },
+  {
+    "kind": "Letter",
+    "title": "Research fellowship offer",
+    "fields": {
+      "reference": "NU-2604",
+      "date": "13/11/2026",
+      "department": "Research Office",
+      "name": "Kim Patel",
+      "registration": "12403104",
+      "email": "student105@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nResearch fellowship offer\nReference: NU-2604\nDate: 13/11/2026\nDepartment: Research Office\nStudent name: Kim Patel\nRegistration no: 12403104\nEmail: student105@example.org\nDear candidate, we are pleased to offer a fellowship in\napplied machine learning. Please confirm acceptance\nwithin seven working days. Yours sincerely, Dean.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-05.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Notice",
+    "title": "Course registration circular",
+    "fields": {
+      "reference": "NU-2605",
+      "date": "16/11/2026",
+      "department": "Academic Affairs"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nCourse registration circular\nReference: NU-2605\nDate: 16/11/2026\nDepartment: Academic Affairs\nStudents are informed that online enrolment for open\nelectives will close on Friday. Please check your\ncourse credits before submission.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-06.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Certificate",
+    "title": "Robotics workshop certificate",
+    "fields": {
+      "reference": "NU-2606",
+      "date": "19/11/2026",
+      "department": "Engineering",
+      "name": "Ravi Kapoor",
+      "registration": "12403106",
+      "email": "student107@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nRobotics workshop certificate\nReference: NU-2606\nDate: 19/11/2026\nDepartment: Engineering\nStudent name: Ravi Kapoor\nRegistration no: 12403106\nEmail: student107@example.org\nThis certificate is awarded for successful\nparticipation in the robotics and automation workshop\nconducted by the department.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-07.jpg",
+    "angle": 3.2,
+    "quality": 1
+  },
+  {
+    "kind": "Application",
+    "title": "Hostel transfer request",
+    "fields": {
+      "reference": "NU-2607",
+      "date": "22/11/2026",
+      "department": "Student Housing",
+      "name": "Tara Gupta",
+      "registration": "12403107",
+      "email": "student108@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nHostel transfer request\nReference: NU-2607\nDate: 22/11/2026\nDepartment: Student Housing\nStudent name: Tara Gupta\nRegistration no: 12403107\nEmail: student108@example.org\nI kindly request a change of residence to the north\nhostel. I have attached the relevant consent letter and\nsupporting information.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-08.jpg",
+    "angle": 1.65,
+    "quality": 3
+  },
+  {
+    "kind": "Form",
+    "title": "Laboratory access form",
+    "fields": {
+      "reference": "NU-2608",
+      "date": "25/11/2026",
+      "department": "Engineering",
+      "name": "Kabir Das",
+      "registration": "12403108",
+      "email": "student109@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nLaboratory access form\nReference: NU-2608\nDate: 25/11/2026\nDepartment: Engineering\nStudent name: Kabir Das\nRegistration no: 12403108\nEmail: student109@example.org\nEnter all required details to register for the digital\nsystems laboratory. Read the rules and sign the\ndeclaration before submission.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-09.jpg",
+    "angle": -4.1,
+    "quality": 2
+  },
+  {
+    "kind": "Notice",
+    "title": "Placement drive notice",
+    "fields": {
+      "reference": "NU-2609",
+      "date": "01/11/2026",
+      "department": "Career Services"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nPlacement drive notice\nReference: NU-2609\nDate: 01/11/2026\nDepartment: Career Services\nAll final year students are invited to register for the\ncampus recruitment drive. Submit a current resume and\nconfirm your attendance by Friday.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "scan-10.jpg",
+    "angle": 0,
+    "quality": 0
+  }
+]

@@ -1,0 +1,464 @@
+[
+  {
+    "kind": "Notice",
+    "title": "Examination timetable",
+    "fields": {
+      "reference": "NU-2650",
+      "date": "16/11/2026",
+      "department": "Design"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nExamination timetable\nReference: NU-2650\nDate: 16/11/2026\nDepartment: Design\nStudents should check the revised schedule before\nvisiting the office. The change takes effect this week.\nLate entries will close at noon.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-00.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Notice",
+    "title": "Campus bus circular",
+    "fields": {
+      "reference": "NU-2651",
+      "date": "19/11/2026",
+      "department": "Physics"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nCampus bus circular\nRef no: NU-2651\nIssue date: 19/11/2026\nDepartment: Physics\nStudents should check the revised schedule before\nvisiting the office. The change takes effect this week.\nLate entries will close at noon.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-01.jpg",
+    "angle": 3.2,
+    "quality": 1
+  },
+  {
+    "kind": "Notice",
+    "title": "Hostel advisory",
+    "fields": {
+      "reference": "NU-2652",
+      "date": "22/11/2026",
+      "department": "Engineering"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nHostel advisory\nReference: NU-2652\nDate: 22/11/2026\nDept: Engineering\nStudents should check the revised schedule before\nvisiting the office. The change takes effect this week.\nLate entries will close at noon.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-02.jpg",
+    "angle": -4.1,
+    "quality": 2
+  },
+  {
+    "kind": "Notice",
+    "title": "Library hours",
+    "fields": {
+      "reference": "NU-2653",
+      "date": "25/11/2026",
+      "department": "Economics"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nLibrary hours\nReference: NU-2653\nDate: 25/11/2026\nDepartment: Economics\nStudents should check the revised schedule before\nvisiting the office. The change takes effect this week.\nLate entries will close at noon.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-03.jpg",
+    "angle": 1.65,
+    "quality": 3
+  },
+  {
+    "kind": "Notice",
+    "title": "Network maintenance",
+    "fields": {
+      "reference": "NU-2654",
+      "date": "01/11/2026",
+      "department": "Design"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nNetwork maintenance\nRef no: NU-2654\nIssue date: 01/11/2026\nDepartment: Design\nStudents should check the revised schedule before\nvisiting the office. The change takes effect this week.\nLate entries will close at noon.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-04.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Notice",
+    "title": "Parking notification",
+    "fields": {
+      "reference": "NU-2655",
+      "date": "04/11/2026",
+      "department": "Physics"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nParking notification\nReference: NU-2655\nDate: 04/11/2026\nDept: Physics\nStudents should check the revised schedule before\nvisiting the office. The change takes effect this week.\nLate entries will close at noon.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-05.jpg",
+    "angle": 3.2,
+    "quality": 1
+  },
+  {
+    "kind": "Application",
+    "title": "Request for study leave",
+    "fields": {
+      "reference": "NU-2656",
+      "date": "07/11/2026",
+      "department": "Engineering",
+      "name": "Ravi Kapoor",
+      "registration": "12403156",
+      "email": "student157@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nRequest for study leave\nReference: NU-2656\nDate: 07/11/2026\nDepartment: Engineering\nStudent name: Ravi Kapoor\nRegistration no: 12403156\nEmail: student157@example.org\nI am writing to request approval from the committee. I\nhave enclosed a copy of the supporting record for your\nconsideration.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-06.jpg",
+    "angle": -4.1,
+    "quality": 2
+  },
+  {
+    "kind": "Application",
+    "title": "Travel grant request",
+    "fields": {
+      "reference": "NU-2657",
+      "date": "10/11/2026",
+      "department": "Economics",
+      "name": "Tara Gupta",
+      "registration": "12403157",
+      "email": "student158@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nTravel grant request\nRef no: NU-2657\nIssue date: 10/11/2026\nDepartment: Economics\nName: Tara Gupta\nStudent ID: 12403157\nEmail: student158@example.org\nI am writing to request approval from the committee. I\nhave enclosed a copy of the supporting record for your\nconsideration.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-07.jpg",
+    "angle": 1.65,
+    "quality": 3
+  },
+  {
+    "kind": "Application",
+    "title": "Fee concession",
+    "fields": {
+      "reference": "NU-2658",
+      "date": "13/11/2026",
+      "department": "Design",
+      "name": "Kabir Das",
+      "registration": "12403158",
+      "email": "student159@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nFee concession\nReference: NU-2658\nDate: 13/11/2026\nDept: Design\nApplicant name: Kabir Das\nRoll number: 12403158\nEmail address: student159@example.org\nI am writing to request approval from the committee. I\nhave enclosed a copy of the supporting record for your\nconsideration.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-08.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Application",
+    "title": "Hostel transfer",
+    "fields": {
+      "reference": "NU-2659",
+      "date": "16/11/2026",
+      "department": "Physics",
+      "name": "Meera Shah",
+      "registration": "12403159",
+      "email": "student160@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nHostel transfer\nReference: NU-2659\nDate: 16/11/2026\nDepartment: Physics\nStudent name: Meera Shah\nRegistration no: 12403159\nEmail: student160@example.org\nI am writing to request approval from the committee. I\nhave enclosed a copy of the supporting record for your\nconsideration.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-09.jpg",
+    "angle": 3.2,
+    "quality": 1
+  },
+  {
+    "kind": "Application",
+    "title": "Duplicate identity card",
+    "fields": {
+      "reference": "NU-2660",
+      "date": "19/11/2026",
+      "department": "Engineering",
+      "name": "Anaya Verma",
+      "registration": "12403160",
+      "email": "student161@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nDuplicate identity card\nRef no: NU-2660\nIssue date: 19/11/2026\nDepartment: Engineering\nName: Anaya Verma\nStudent ID: 12403160\nEmail: student161@example.org\nI am writing to request approval from the committee. I\nhave enclosed a copy of the supporting record for your\nconsideration.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-10.jpg",
+    "angle": -4.1,
+    "quality": 2
+  },
+  {
+    "kind": "Application",
+    "title": "Permission for internship",
+    "fields": {
+      "reference": "NU-2661",
+      "date": "22/11/2026",
+      "department": "Economics",
+      "name": "Dev Mehta",
+      "registration": "12403161",
+      "email": "student162@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nPermission for internship\nReference: NU-2661\nDate: 22/11/2026\nDept: Economics\nApplicant name: Dev Mehta\nRoll number: 12403161\nEmail address: student162@example.org\nI am writing to request approval from the committee. I\nhave enclosed a copy of the supporting record for your\nconsideration.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-11.jpg",
+    "angle": 1.65,
+    "quality": 3
+  },
+  {
+    "kind": "Certificate",
+    "title": "Course completion",
+    "fields": {
+      "reference": "NU-2662",
+      "date": "25/11/2026",
+      "department": "Design",
+      "name": "Ira Sen",
+      "registration": "12403162",
+      "email": "student163@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nCourse completion\nReference: NU-2662\nDate: 25/11/2026\nDepartment: Design\nStudent name: Ira Sen\nRegistration no: 12403162\nEmail: student163@example.org\nThe university confirms that the named student has\nsuccessfully completed the prescribed activities and\nmet all academic requirements.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-12.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Certificate",
+    "title": "Award for innovation",
+    "fields": {
+      "reference": "NU-2663",
+      "date": "01/11/2026",
+      "department": "Physics",
+      "name": "Aman Rao",
+      "registration": "12403163",
+      "email": "student164@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nAward for innovation\nRef no: NU-2663\nIssue date: 01/11/2026\nDepartment: Physics\nName: Aman Rao\nStudent ID: 12403163\nEmail: student164@example.org\nThe university confirms that the named student has\nsuccessfully completed the prescribed activities and\nmet all academic requirements.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-13.jpg",
+    "angle": 3.2,
+    "quality": 1
+  },
+  {
+    "kind": "Certificate",
+    "title": "Proof of enrolment",
+    "fields": {
+      "reference": "NU-2664",
+      "date": "04/11/2026",
+      "department": "Engineering",
+      "name": "Kim Patel",
+      "registration": "12403164",
+      "email": "student165@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nProof of enrolment\nReference: NU-2664\nDate: 04/11/2026\nDept: Engineering\nApplicant name: Kim Patel\nRoll number: 12403164\nEmail address: student165@example.org\nThe university confirms that the named student has\nsuccessfully completed the prescribed activities and\nmet all academic requirements.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-14.jpg",
+    "angle": -4.1,
+    "quality": 2
+  },
+  {
+    "kind": "Certificate",
+    "title": "Certificate of merit",
+    "fields": {
+      "reference": "NU-2665",
+      "date": "07/11/2026",
+      "department": "Economics",
+      "name": "Riya Joshi",
+      "registration": "12403165",
+      "email": "student166@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nCertificate of merit\nReference: NU-2665\nDate: 07/11/2026\nDepartment: Economics\nStudent name: Riya Joshi\nRegistration no: 12403165\nEmail: student166@example.org\nThe university confirms that the named student has\nsuccessfully completed the prescribed activities and\nmet all academic requirements.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-15.jpg",
+    "angle": 1.65,
+    "quality": 3
+  },
+  {
+    "kind": "Certificate",
+    "title": "Participation record",
+    "fields": {
+      "reference": "NU-2666",
+      "date": "10/11/2026",
+      "department": "Design",
+      "name": "Ravi Kapoor",
+      "registration": "12403166",
+      "email": "student167@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nParticipation record\nRef no: NU-2666\nIssue date: 10/11/2026\nDepartment: Design\nName: Ravi Kapoor\nStudent ID: 12403166\nEmail: student167@example.org\nThe university confirms that the named student has\nsuccessfully completed the prescribed activities and\nmet all academic requirements.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-16.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Certificate",
+    "title": "Research distinction",
+    "fields": {
+      "reference": "NU-2667",
+      "date": "13/11/2026",
+      "department": "Physics",
+      "name": "Tara Gupta",
+      "registration": "12403167",
+      "email": "student168@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nResearch distinction\nReference: NU-2667\nDate: 13/11/2026\nDept: Physics\nApplicant name: Tara Gupta\nRoll number: 12403167\nEmail address: student168@example.org\nThe university confirms that the named student has\nsuccessfully completed the prescribed activities and\nmet all academic requirements.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-17.jpg",
+    "angle": 3.2,
+    "quality": 1
+  },
+  {
+    "kind": "Form",
+    "title": "Library membership",
+    "fields": {
+      "reference": "NU-2668",
+      "date": "16/11/2026",
+      "department": "Engineering",
+      "name": "Kabir Das",
+      "registration": "12403168",
+      "email": "student169@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nLibrary membership\nReference: NU-2668\nDate: 16/11/2026\nDepartment: Engineering\nStudent name: Kabir Das\nRegistration no: 12403168\nEmail: student169@example.org\nProvide all contact details in block letters. Select\none option and sign the declaration after checking the\ninformation.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-18.jpg",
+    "angle": -4.1,
+    "quality": 2
+  },
+  {
+    "kind": "Form",
+    "title": "Laboratory booking",
+    "fields": {
+      "reference": "NU-2669",
+      "date": "19/11/2026",
+      "department": "Economics",
+      "name": "Meera Shah",
+      "registration": "12403169",
+      "email": "student170@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nLaboratory booking\nRef no: NU-2669\nIssue date: 19/11/2026\nDepartment: Economics\nName: Meera Shah\nStudent ID: 12403169\nEmail: student170@example.org\nProvide all contact details in block letters. Select\none option and sign the declaration after checking the\ninformation.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-19.jpg",
+    "angle": 1.65,
+    "quality": 3
+  },
+  {
+    "kind": "Form",
+    "title": "Travel consent",
+    "fields": {
+      "reference": "NU-2670",
+      "date": "22/11/2026",
+      "department": "Design",
+      "name": "Anaya Verma",
+      "registration": "12403170",
+      "email": "student171@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nTravel consent\nReference: NU-2670\nDate: 22/11/2026\nDept: Design\nApplicant name: Anaya Verma\nRoll number: 12403170\nEmail address: student171@example.org\nProvide all contact details in block letters. Select\none option and sign the declaration after checking the\ninformation.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-20.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Form",
+    "title": "Alumni registration",
+    "fields": {
+      "reference": "NU-2671",
+      "date": "25/11/2026",
+      "department": "Physics",
+      "name": "Dev Mehta",
+      "registration": "12403171",
+      "email": "student172@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nAlumni registration\nReference: NU-2671\nDate: 25/11/2026\nDepartment: Physics\nStudent name: Dev Mehta\nRegistration no: 12403171\nEmail: student172@example.org\nProvide all contact details in block letters. Select\none option and sign the declaration after checking the\ninformation.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-21.jpg",
+    "angle": 3.2,
+    "quality": 1
+  },
+  {
+    "kind": "Form",
+    "title": "Medical information",
+    "fields": {
+      "reference": "NU-2672",
+      "date": "01/11/2026",
+      "department": "Engineering",
+      "name": "Ira Sen",
+      "registration": "12403172",
+      "email": "student173@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nMedical information\nRef no: NU-2672\nIssue date: 01/11/2026\nDepartment: Engineering\nName: Ira Sen\nStudent ID: 12403172\nEmail: student173@example.org\nProvide all contact details in block letters. Select\none option and sign the declaration after checking the\ninformation.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-22.jpg",
+    "angle": -4.1,
+    "quality": 2
+  },
+  {
+    "kind": "Form",
+    "title": "Hostel preferences",
+    "fields": {
+      "reference": "NU-2673",
+      "date": "04/11/2026",
+      "department": "Economics",
+      "name": "Aman Rao",
+      "registration": "12403173",
+      "email": "student174@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nHostel preferences\nReference: NU-2673\nDate: 04/11/2026\nDept: Economics\nApplicant name: Aman Rao\nRoll number: 12403173\nEmail address: student174@example.org\nProvide all contact details in block letters. Select\none option and sign the declaration after checking the\ninformation.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-23.jpg",
+    "angle": 1.65,
+    "quality": 3
+  },
+  {
+    "kind": "Letter",
+    "title": "Conference invitation",
+    "fields": {
+      "reference": "NU-2674",
+      "date": "07/11/2026",
+      "department": "Design",
+      "name": "Kim Patel",
+      "registration": "12403174",
+      "email": "student175@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nConference invitation\nReference: NU-2674\nDate: 07/11/2026\nDepartment: Design\nStudent name: Kim Patel\nRegistration no: 12403174\nEmail: student175@example.org\nDear faculty member, we are pleased to confirm the\narrangements discussed at our last meeting. Kindly\ncontact the office for further details. Regards,\nDirector.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-24.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Letter",
+    "title": "Research reference",
+    "fields": {
+      "reference": "NU-2675",
+      "date": "10/11/2026",
+      "department": "Physics",
+      "name": "Riya Joshi",
+      "registration": "12403175",
+      "email": "student176@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nResearch reference\nRef no: NU-2675\nIssue date: 10/11/2026\nDepartment: Physics\nName: Riya Joshi\nStudent ID: 12403175\nEmail: student176@example.org\nDear faculty member, we are pleased to confirm the\narrangements discussed at our last meeting. Kindly\ncontact the office for further details. Regards,\nDirector.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-25.jpg",
+    "angle": 3.2,
+    "quality": 1
+  },
+  {
+    "kind": "Letter",
+    "title": "Internship offer",
+    "fields": {
+      "reference": "NU-2676",
+      "date": "13/11/2026",
+      "department": "Engineering",
+      "name": "Ravi Kapoor",
+      "registration": "12403176",
+      "email": "student177@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nInternship offer\nReference: NU-2676\nDate: 13/11/2026\nDept: Engineering\nApplicant name: Ravi Kapoor\nRoll number: 12403176\nEmail address: student177@example.org\nDear faculty member, we are pleased to confirm the\narrangements discussed at our last meeting. Kindly\ncontact the office for further details. Regards,\nDirector.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-26.jpg",
+    "angle": -4.1,
+    "quality": 2
+  },
+  {
+    "kind": "Letter",
+    "title": "Joining confirmation",
+    "fields": {
+      "reference": "NU-2677",
+      "date": "16/11/2026",
+      "department": "Economics",
+      "name": "Tara Gupta",
+      "registration": "12403177",
+      "email": "student178@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nJoining confirmation\nReference: NU-2677\nDate: 16/11/2026\nDepartment: Economics\nStudent name: Tara Gupta\nRegistration no: 12403177\nEmail: student178@example.org\nDear faculty member, we are pleased to confirm the\narrangements discussed at our last meeting. Kindly\ncontact the office for further details. Regards,\nDirector.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-27.jpg",
+    "angle": 1.65,
+    "quality": 3
+  },
+  {
+    "kind": "Letter",
+    "title": "Appointment letter",
+    "fields": {
+      "reference": "NU-2678",
+      "date": "19/11/2026",
+      "department": "Design",
+      "name": "Kabir Das",
+      "registration": "12403178",
+      "email": "student179@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nAppointment letter\nRef no: NU-2678\nIssue date: 19/11/2026\nDepartment: Design\nName: Kabir Das\nStudent ID: 12403178\nEmail: student179@example.org\nDear faculty member, we are pleased to confirm the\narrangements discussed at our last meeting. Kindly\ncontact the office for further details. Regards,\nDirector.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-28.jpg",
+    "angle": 0,
+    "quality": 0
+  },
+  {
+    "kind": "Letter",
+    "title": "Project endorsement",
+    "fields": {
+      "reference": "NU-2679",
+      "date": "22/11/2026",
+      "department": "Physics",
+      "name": "Meera Shah",
+      "registration": "12403179",
+      "email": "student180@example.org"
+    },
+    "text": "Northbridge University\nOffice of Academic Records\nProject endorsement\nReference: NU-2679\nDate: 22/11/2026\nDept: Physics\nApplicant name: Meera Shah\nRoll number: 12403179\nEmail address: student180@example.org\nDear faculty member, we are pleased to confirm the\narrangements discussed at our last meeting. Kindly\ncontact the office for further details. Regards,\nDirector.\nOffice of the Registrar\nSample record for demonstration",
+    "file": "test-29.jpg",
+    "angle": 3.2,
+    "quality": 1
+  }
+]

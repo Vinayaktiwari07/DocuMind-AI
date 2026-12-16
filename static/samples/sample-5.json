@@ -1,0 +1,38 @@
+{
+  "id": "sample-5",
+  "title": "Course registration circular",
+  "fields": {
+    "name": "",
+    "registration": "",
+    "reference": "NU-2605",
+    "date": "16/11/2026",
+    "department": "Academic Affairs",
+    "email": ""
+  },
+  "kind": "Notice",
+  "prediction": {
+    "kind": "Notice",
+    "score": 79,
+    "keywords": [
+      "department",
+      "check",
+      "students",
+      "registrar",
+      "circular"
+    ]
+  },
+  "pages": [
+    {
+      "text": "Northbridge University\n\nOffice of Academic Records\n\nCourse registration circular\nReference: NU-2605\n\nDate: 16/11/2026\n\nDepartment: Academic Affairs\n\nStudents are informed that online enrolment for open\nelectives will close on Friday. Please check your\ncourse credits before submission.\n\nOffice of the Registrar\n\nSample record for demonstration",
+      "confidence": 96,
+      "boxes": [],
+      "angle": 0,
+      "image": "/samples/sample-5.jpg"
+    }
+  ],
+  "version": 0,
+  "updated": "2026-11-23T10:00:00.000Z",
+  "state": "verified",
+  "sample": true,
+  "filename": "scan-06.jpg"
+}

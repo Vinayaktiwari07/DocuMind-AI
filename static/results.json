@@ -1,0 +1,16 @@
+{
+  "pages": 30,
+  "rawCER": 33.88,
+  "cer": 0.32,
+  "wer": 2.43,
+  "fieldRecall": 87.04,
+  "fieldPrecision": 89.24,
+  "hits": 141,
+  "expected": 162,
+  "found": 158,
+  "accuracy": 83.33,
+  "meanMs": 562,
+  "search": 16,
+  "plain": 12,
+  "queries": 16
+}

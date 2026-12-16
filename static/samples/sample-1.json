@@ -1,0 +1,47 @@
+{
+  "id": "sample-1",
+  "title": "Merit scholarship application",
+  "fields": {
+    "name": "Dev Mehta",
+    "registration": "12403101",
+    "reference": "NU-2601",
+    "date": "04/11/2026",
+    "department": "Financial Aid",
+    "email": "studentl02@example.org"
+  },
+  "kind": "Application",
+  "prediction": {
+    "kind": "Application",
+    "score": 69,
+    "keywords": [
+      "for",
+      "request",
+      "application",
+      "my",
+      "attached"
+    ]
+  },
+  "pages": [
+    {
+      "text": "Northbridge University\n\nOffice of Academic Records\n\nMerit scholarship application\nReference: NU-2601\n\nDate: 04/11/2026\n\nDepartment: Financial Aid\n\nStudent name: Dev Mehta\n\nRegistration no: 12403101\n\nEmail: studentl02@example.org\n\n| request consideration for the academic merit\nscholarship. My supporting marksheet and proof of\nenrolment are attached for review.\n\nOffice of the Registrar\n\nSample record for demonstration",
+      "confidence": 95,
+      "boxes": [
+        {
+          "word": "studentl02@example.org",
+          "x": 0.1849112426035503,
+          "y": 0.473592571096924,
+          "w": 0.28550295857988167,
+          "h": 0.01857225769007545,
+          "confidence": 54
+        }
+      ],
+      "angle": -4,
+      "image": "/samples/sample-1.jpg"
+    }
+  ],
+  "version": 0,
+  "updated": "2026-11-27T10:00:00.000Z",
+  "state": "review",
+  "sample": true,
+  "filename": "scan-02.jpg"
+}

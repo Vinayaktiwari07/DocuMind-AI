@@ -1,0 +1,47 @@
+{
+  "id": "sample-3",
+  "title": "Library membership form",
+  "fields": {
+    "name": "Aman Rao",
+    "registration": "12403103",
+    "reference": "NU-2603",
+    "date": "10/11/2026",
+    "department": "Central Library",
+    "email": "studentl04@example.org"
+  },
+  "kind": "Form",
+  "prediction": {
+    "kind": "Form",
+    "score": 78,
+    "keywords": [
+      "form",
+      "and",
+      "applicant",
+      "complete",
+      "sign"
+    ]
+  },
+  "pages": [
+    {
+      "text": "Northbridge University\nOffice of Academic Records\n\nLibrary membership form\nReference: NU-2603\n\nDate: 10/11/2026\n\nDepartment: Central Library\n\nStudent name: Aman Rao\n\nRegistration no: 12403103\n\nEmail: studentl04@example.org\n\nComplete all fields and sign the membership\ndeclaration. The applicant agrees to return borrowed\nbooks before the due date.\n\nOffice of the Registrar\n\nSample record for demonstration",
+      "confidence": 95,
+      "boxes": [
+        {
+          "word": "studentl04@example.org",
+          "x": 0.1800450112528132,
+          "y": 0.473376243417203,
+          "w": 0.2903225806451613,
+          "h": 0.018724400234055003,
+          "confidence": 62
+        }
+      ],
+      "angle": 3.3,
+      "image": "/samples/sample-3.jpg"
+    }
+  ],
+  "version": 0,
+  "updated": "2026-11-25T10:00:00.000Z",
+  "state": "verified",
+  "sample": true,
+  "filename": "scan-04.jpg"
+}

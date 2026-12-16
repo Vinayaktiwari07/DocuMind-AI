@@ -1,0 +1,47 @@
+{
+  "id": "sample-4",
+  "title": "Research fellowship offer",
+  "fields": {
+    "name": "Kim Patel",
+    "registration": "12403104",
+    "reference": "NU-2604",
+    "date": "13/11/2026",
+    "department": "Research Office",
+    "email": "studentlO5@example.org"
+  },
+  "kind": "Letter",
+  "prediction": {
+    "kind": "Letter",
+    "score": 38,
+    "keywords": [
+      "dear",
+      "yours",
+      "sincerely",
+      "reference",
+      "of"
+    ]
+  },
+  "pages": [
+    {
+      "text": "Northbridge University\n\nOffice of Academic Records\n\nResearch fellowship offer\n\nReference: NU-2604\n\nDate: 13/11/2026\n\nDepartment: Research Office\n\nStudent name: Kim Patel\n\nRegistration no: 12403104\n\nEmail: studentlO5@example.org\n\nDear candidate, we are pleased to offer a fellowship in\napplied machine learning. Please confirm acceptance\nwithin seven working days. Yours sincerely, Dean.\nOffice of the Registrar\n\nSample record for demonstration",
+      "confidence": 95,
+      "boxes": [
+        {
+          "word": "studentlO5@example.org",
+          "x": 0.15564516129032258,
+          "y": 0.4725609756097561,
+          "w": 0.31129032258064515,
+          "h": 0.018902439024390243,
+          "confidence": 55
+        }
+      ],
+      "angle": 0,
+      "image": "/samples/sample-4.jpg"
+    }
+  ],
+  "version": 0,
+  "updated": "2026-11-24T10:00:00.000Z",
+  "state": "review",
+  "sample": true,
+  "filename": "scan-05.jpg"
+}

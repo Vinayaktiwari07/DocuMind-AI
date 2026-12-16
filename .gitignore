@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+data/
+node_modules/
+.env*
+*.log
+.DS_Store
+*.key
+*.pem
+uploads/
+backups/
+*.zip
+demo-build/

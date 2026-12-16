@@ -1,0 +1,38 @@
+DocuMind AI  |  P7  |  Quick start
+
+1. Demo aaj hi dekhna hai?
+   https://documind-ocr-demo.sunlitcricket1.chatgpt.site
+   Login ki zaroorat nahi hai. Upload document > Try sample image.
+   Naam aur registration number scan se match karo, phir Verify & save.
+   Archive mein 12403108 search karo. PDF export karke transcript dekho.
+   Demo mein sirf fictional data use karo. Saved records isi browser
+   profile mein rehte hain. Browser data clear karne se ye hat sakte hain.
+
+2. Internet ke bina demo
+   DocuMind-Offline.html ko Chrome ya Edge mein open karo. Agar browser
+   local storage block kare to neeche wala Windows setup use karo.
+   Ye file, online demo aur Windows archive alag hain. Sync nahi hota.
+
+3. Windows par poora project
+   ZIP ko Downloads mein Extract All karo. ZIP ke andar se file mat chalao.
+   Extracted DocuMindAI folder mein Install-on-D.cmd double-click karo.
+   Ye D:\DocuMindAI folder create karta hai. Agar tum wahin pehle se
+   extract kar chuke ho to seedha Start.cmd chalao.
+   Pehli baar internet chahiye. Python 3.12 install karna pad sakta hai.
+   Terminal khula rakho. Browser mein apna local admin banao.
+   Kam se kam 10 characters ka naya password rakho. Setup key khaali rakho.
+   Band karne ke liye terminal mein Ctrl+C use karo.
+   Baad mein D:\DocuMindAI\Start.cmd se app khulega.
+
+4. GitHub upload
+   Pehli baar app chalane ke baad, source edit karne se pehle,
+   D:\DocuMindAI\Push-to-GitHub.cmd double-click karo. Agar zaroorat ho
+   to Git aur GitHub CLI install karo. Browser mein GitHub login karo.
+   Account aur private repo ka naam check karo. Sahi ho to YES likho.
+   Success par verified URL dikhega. Agar script ruk jaaye to README.md
+   ka First GitHub push section dekho. Password ya token share mat karo.
+
+5. Class presentation
+   docs\DocuMind-Report.pdf aur docs\Demo-and-viva.md padho.
+   examples folder mein practice ke liye fictional scans aur ek PDF hai.
+   OCR printed English ke liye hai. Test results synthetic scans ke hain.

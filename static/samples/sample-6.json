@@ -1,0 +1,38 @@
+{
+  "id": "sample-6",
+  "title": "Robotics workshop certificate",
+  "fields": {
+    "name": "Ravi Kapoor",
+    "registration": "12403106",
+    "reference": "NU-2606",
+    "date": "19/11/2026",
+    "department": "Engineering",
+    "email": "studentlO7@example.org"
+  },
+  "kind": "Certificate",
+  "prediction": {
+    "kind": "Certificate",
+    "score": 60,
+    "keywords": [
+      "certificate",
+      "awarded",
+      "is",
+      "participation",
+      "student"
+    ]
+  },
+  "pages": [
+    {
+      "text": "Northbridge University\nOffice of Academic Records\n\nRobotics workshop certificate\nReference: NU-2606\n\nDate: 19/11/2026\n\nDepartment: Engineering\n\nStudent name: Ravi Kapoor\n\nRegistration no: 12403106\n\nEmail: studentlO7@example.org\n\nThis certificate is awarded for successful\nparticipation in the robotics and automation workshop\nconducted by the department.\n\nOffice of the Registrar\n\nSample record for demonstration",
+      "confidence": 96,
+      "boxes": [],
+      "angle": 3.3,
+      "image": "/samples/sample-6.jpg"
+    }
+  ],
+  "version": 0,
+  "updated": "2026-11-22T10:00:00.000Z",
+  "state": "verified",
+  "sample": true,
+  "filename": "scan-07.jpg"
+}
